@@ -4,9 +4,9 @@ import 'package:zad_grad_project/core/routing/app_router.dart';
 import 'package:zad_grad_project/core/routing/routes.dart' show Routes;
 
 class ZadApp extends StatelessWidget {
-  const ZadApp({super.key , required this.appRouter});
+  const ZadApp({super.key, required this.appRouter});
 
-  final AppRouter appRouter ;
+  final AppRouter appRouter;
 
   @override
   Widget build(BuildContext context) {
@@ -19,9 +19,10 @@ class ZadApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         title: 'Zad App',
         initialRoute: Routes.onBoardingScreen,
-        onGenerateRoute: (settings) {
-          return AppRouter().generateRoute(settings);
-        },
+        onGenerateInitialRoutes: (initialRoute) => [
+          appRouter.generateRoute(RouteSettings(name: initialRoute)),
+        ],
+        onGenerateRoute: appRouter.generateRoute,
       ),
     );
   }
