@@ -17,13 +17,13 @@ class OnboardingModel {
           'Discover delicious discounted meals from nearby restaurants and help reduce food waste.',
     ),
     OnboardingModel(
-      image: 'assets/images/onboarding_images/share_meal.png',
+      image: 'assets/images/onboarding_images/share_meal2.png',
       title: 'Share Meals.\nSpread Kindness.',
       description:
           'Support your community by donating meals to people who need them.',
     ),
     OnboardingModel(
-      image: 'assets/images/onboarding_images/nearby_pickup.png',
+      image: 'assets/images/onboarding_images/nearby_pickup2.png',
       title: 'Good Food,\nRight Nearby',
       description:
           'Find nearby offers, reserve meals, and collect them quickly while making a difference.',
